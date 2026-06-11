@@ -1,0 +1,67 @@
+20 perguntas sobre orientacao a objetos no Sistema Academico
+
+Projeto: Sistema Academico
+
+1. O que e uma classe e quais classes foram criadas neste projeto?
+R: Classe e um modelo que define atributos e comportamentos de um objeto. As classes são Aluno, Professor, Pessoa, Disciplina e SistemaAcademico.
+
+2. O que e um objeto e quais objetos sao instanciados na funcao main de Sistema_academico.py?
+R: Objeto e uma instancia de uma classe. Alunos, Professores e disciplinas
+
+3. Qual e a responsabilidade da classe Pessoa dentro do projeto?
+R: serve como base para armazenar dados comuns de pessoas no sistema.
+
+4. Por que Aluno e Professor herdam da classe Pessoa?
+R: porque possuem caracteristicas comuns.
+
+5. Quais atributos a classe Aluno recebe diretamente da classe Pessoa?
+R: nome, CPF e idade.
+
+6. Quais atributos sao especificos da classe Aluno?
+R: Matricula, curso e lista de disciplinas.
+
+7. Quais atributos sao especificos da classe Professor?
+R: registro, area e disciplina.
+
+8. Qual e a responsabilidade da classe Disciplina no sistema?
+R: Representar uma materia da disciplina, armazenando dados da disciplina, alunos e professores.
+
+9. Como o metodo super() e utilizado nos construtores de Aluno e Professor?
+R: utilizado para chamar o construtor da classe Pessoa dentro das classes Aluno e Professor, reaproveitando a inicializacao dos atributos herdados.
+
+10. O que o metodo __init__ faz em cada classe do projeto?
+R: inicializar os atributos dos objetos no momento em que eles sao criados.
+
+11. O que o metodo __str__ permite fazer ao imprimir objetos como Aluno, Professor e Disciplina?
+R: permite exibir os objetos de forma mais organizada e legivel quando sao impressos na tela.
+
+12. Como acontece a associacao entre um aluno e uma disciplina?
+R: acontece quando o aluno e matriculado em uma disciplina e ambas as listas sao atualizadas.
+
+13. Como acontece a associacao entre um professor e uma disciplina?
+R: acontece quando um professor e definido como responsavel por determinada disciplina.
+
+14. Por que a classe Disciplina possui uma lista de alunos?
+R: para armazenar todos os estudantes matriculados naquela disciplina.
+
+15. Por que a classe Aluno possui uma lista de disciplinas?
+R: para armazenar todas as materias em que o aluno esta matriculado.
+
+16. Como o metodo matricular_aluno ajuda a manter a relacao entre aluno e disciplina?
+R: ajuda a manter a relacao entre aluno e disciplina adicionando o aluno na disciplina e a disciplina no aluno.
+
+17. Como o metodo definir_professor ajuda a manter a relacao entre professor e disciplina?
+R: ajuda a manter a relacao entre professor e disciplina associando o professor a disciplina correspondente.
+
+18. O que o metodo remover_dados da classe Aluno faz e quais atributos ele modifica?
+R: remove ou limpa informacoes do aluno.
+
+19. Qual e a responsabilidade da classe SistemaAcademico em relacao as outras classes?
+R: responsabilidade de controlar e organizar o funcionamento geral do sistema.
+
+20. Como os conceitos de classe, objeto, heranca, encapsulamento e associacao aparecem no projeto?
+R: classe: estrutura usada para criar objetos;
+objeto: instancia criada a partir das classes;
+heranca: Aluno e Professor herdando de Pessoa;
+encapsulamento: organizacao dos atributos e metodos dentro das classes;
+associacao: relacao entre alunos, professores e disciplinas dentro do sistema.
